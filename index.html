@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Little Chef's Kitchen 🎀</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Pacifico&family=Quicksand:wght@400;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body id="main-body" class="home-mode">
+    <div id="emoji-container"></div>
+    <header>
+        <h1 class="red-title" id="page-title">Little Chef's Kitchen <span class="beating-heart">🎀</span></h1>
+    </header>
+
+    <main class="main-layout">
+        <aside class="cuisine-sidebar">
+            <h2 class="sidebar-title">Cuisines</h2>
+            <div class="cuisine-link" onclick="switchToIndian()">Indian</div>
+            <div class="cuisine-link" onclick="switchToChinese()">Chinese</div>
+            <div class="cuisine-link" onclick="switchToMexican()">Mexican</div>
+            <div class="cuisine-link" onclick="switchToItalian()">Italian</div>
+            <div class="cuisine-link" onclick="switchToFrench()">French</div>
+            <div class="cuisine-link" onclick="location.reload()">Home</div>
+        </aside>
+        <div id="recipe-grid" class="grid-container"></div>
+    </main>
+
+    <footer id="chatbot-panel" class="emerald-gemini-bar">
+        <div class="gemini-content">
+            <span class="gemini-icon">🟢</span>
+            <div id="chat-display" class="chat-mini-view">Bonjour, Little Chef! I'm Gemini, your Emerald Bestie.</div>
+            <div class="input-group">
+                <input type="text" id="chat-input" placeholder="Ask me anything...">
+                <button id="chat-send">✨</button>
+            </div>
+        </div>
+    </footer>
+
+    <div id="recipe-modal" class="aesthetic-modal">
+        <div class="modal-card">
+            <span class="close-btn" onclick="closeModal()">×</span>
+            <div id="recipe-render" class="recipe-content"></div>
+            <hr class="aesthetic-divider">
+            <div class="voice-controls">
+                <button onclick="startLesson()" class="v-btn">🎬 Start</button>
+                <button onclick="nextStep()" class="v-btn">➡️ Next</button>
+                <button onclick="replayStep()" class="v-btn">🔄 Replay</button>
+            </div>
+            <div id="active-speech-text" class="speech-subtitle">Ready for an emerald-class meal?</div>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
